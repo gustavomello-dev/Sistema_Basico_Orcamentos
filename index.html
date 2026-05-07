@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="css/style.css" />
+        <title>Cotação Bordada</title>
+    </head>
+    <body>
+        <main>
+            <form action="">
+                <div id="tipo-div">
+                    <select name="" id="tipo">
+                        <option value="tafeta">Tafetá</option>
+                        <option value="altaDefinicao">Alta Definicao</option>
+                        <option value="ambos">Ambos</option>
+                    </select>
+                    <label for="">Valor da %</label>
+                    <input type="number" id="porcentagem">
+                </div>
+                <div id="tamanho">
+                    <label for="">Largura</label>
+                    <select name="" id="largura">
+                        <option value="12">12</option>
+                        <option value="15">15</option>
+                        <option value="18">18</option>
+                        <option value="20">20</option>
+                        <option value="25">25</option>
+                        <option value="28">28</option>
+                        <option value="33">33</option>
+                        <option value="40">40</option>
+                        <option value="50">50</option>
+                        <option value="66">66</option>
+                    </select>
+                    <label for="">Comprimento</label>
+                    <input type="number" id="comprimento" />
+                </div>
+                <div id="areabordado">
+                    <label for="">Bordado</label>
+                    <input type="number" id="bordado" />
+                    <label for="">2°Bordado</label>
+                    <input type="number" name="" id="bordado2" />
+                    <label for="">3°Bordado</label>
+                    <input type="number" name="" id="bordado3" />
+                    <label for="">4°Bordado</label>
+                    <input type="number" name="" id="bordado4" />
+                </div>
+                <button type="button" id="orcamento">Orçamento</button>
+            </form>
+        </main>
+
+        <section>
+            <div id="resultado">
+                
+            </div>
+            <div style="margin-top: 20px;">
+                <button id="baixarJPG">Baixar JPEG</button>
+                <button id="baixarPDF">Baixar PDF</button>
+            </div>
+        </section>
+
+        
+        <script type="module" src="js/index.js"></script>
+        <script type="module" src="js/tabela.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    </body>
+</html>
